@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("labi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8aebc9e9a806c295da90489da1b8a6cd17354d50")]
 [assembly: System.Reflection.AssemblyProductAttribute("labi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("labi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
