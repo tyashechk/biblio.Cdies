@@ -1,0 +1,14 @@
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\bin\Debug\net9.0\labi.exe
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\bin\Debug\net9.0\labi.deps.json
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\bin\Debug\net9.0\labi.runtimeconfig.json
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\bin\Debug\net9.0\labi.dll
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\bin\Debug\net9.0\labi.pdb
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.AssemblyInfo.cs
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.dll
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\refint\labi.dll
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.pdb
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\labi.genruntimeconfig.cache
+C:\Users\Admin\Documents\GitHub\biblio.Cdies\labi\obj\Debug\net9.0\ref\labi.dll
